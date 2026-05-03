@@ -10,7 +10,7 @@ CSS3
 JavaScript
 
 The goal of this repository is to practice frontend development, improve problem-solving skills, and build interactive web applications.
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 🎯 Purpose of This Repository
 
 This repository is created to:
@@ -20,8 +20,9 @@ Practice frontend development
 * Improve JavaScript skills
 * Learn responsive UI design
 * Experiment with new web concepts
-----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------
 📂 Current Projects
+
 1️⃣.🎲 Dice Roller
 
 A simple and interactive Dice Roller web application where users can roll one or multiple dice and instantly get random results.
