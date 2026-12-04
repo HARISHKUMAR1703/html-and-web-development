@@ -31,8 +31,9 @@ Features
 * Roll multiple dice
 * Random number generation
 * Interactive UI
-* Responsive design
+* Fully responsive design
 * Built using pure JavaScript
+* Dice rolling animation
 Technologies Used
 * HTML
 * CSS
