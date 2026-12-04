@@ -34,8 +34,8 @@ Features
 * Fully responsive design
 * Built using pure JavaScript
 * Dice rolling animation
-*
-  Technologies Used
+
+Technologies Used
 * HTML
 * CSS
 * JavaScript
