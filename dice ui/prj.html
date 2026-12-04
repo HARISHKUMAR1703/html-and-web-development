@@ -1,20 +1,30 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roll The Dice</title>
     <link rel="stylesheet" href="prj2.css">
-   
 </head>
-<body id="body" >
-    <div id="r">
-        
-        <h1 id="h">Roll The Dice:</h1>
-        <label for="n">Number of dice to roll:</label>
-        <input type="number" id="n" value="1" min="1">
-        <button id="b" onclick="roll()" >Roll</button>
+<body id="body">
+    <main id="r">
+        <header class="header">
+            <h1 id="h">Roll The Dice</h1>
+            <p class="subtitle">Choose how many dice to throw and roll.</p>
+        </header>
+
+        <div class="controls">
+            <div class="input-group">
+                <label for="n">Number of dice</label>
+                <input type="number" id="n" value="1" min="1">
+            </div>
+            <button id="b" type="button" onclick="roll()">Roll Dice</button>
+        </div>
+
         <div id="res"></div>
         <div id="rim"></div>
+    </main>
 
-    </div>
     <script src="prj1.js"></script>
 </body>
 </html>
